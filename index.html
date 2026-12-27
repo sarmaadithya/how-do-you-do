@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How do you do? A mood tracker for iPhone and Apple Watch</title>
+<meta name="description" content="Drag how you feel into the drop and watch the colours blend. A free, private mood tracker for iPhone and Apple Watch.">
+<link rel="icon" href="images/icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1626);--ink:light-dark(#241f33,#f3f0fa);--soft:light-dark(#575069,#bdb5d1);--line:light-dark(#e6e1ef,#393249);--link:light-dark(#4b55b8,#a9b2ff)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}
+h2{font-size:clamp(30px,5vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:800;line-height:1.3}
+p{margin:0}a{color:var(--link)}:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+header{background:linear-gradient(176deg in oklab,#f79b4b 4%,#f8d75e 18%,#86cf9e 33%,#adb1b8 46%,#74aeea 59%,#a77bee 72%,#f493c4 85%,#e75f57 98%);color:#1d1830;padding:28px 20px 56px}
+header>div{max-width:1040px;margin:auto}main{max-width:1080px;margin:auto}
+main{padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:#1d1830;background:#ffffffb8;border-radius:99px;padding:11px 20px;font-weight:700;text-decoration:none}
+.logo{display:block;width:112px;height:112px;border-radius:26px;margin-top:64px;box-shadow:0 10px 30px #1d183040}
+h1{font-size:clamp(44px,9vw,84px);font-weight:800;margin-top:24px;letter-spacing:-.02em}
+header p{font-size:21px;font-weight:700;margin-top:14px;max-width:34ch;line-height:1.4}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+.lead{color:var(--soft);margin-top:12px;max-width:60ch}
+.shots{display:grid;grid-template-columns:repeat(5,minmax(180px,1fr));gap:20px;margin-top:32px;overflow-x:auto;padding:4px 4px 20px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:28px;border:1px solid var(--line)}
+figcaption{margin-top:12px;font-weight:700;text-align:center}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 40px;margin:36px 0 0}
+.qa p{color:var(--soft);margin-top:6px}
+dl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:0 32px;margin:32px 0 0}
+dt,dd{margin:0;padding:18px 0;border-top:1px solid var(--line)}dt{font-weight:800}dd{max-width:64ch}
+@media(max-width:640px){dl{display:block}dd{border:0;padding-top:0}dt{padding-bottom:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div>
+<nav aria-label="Page"><a href="#app">The app</a><a href="#help">Help</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
+<img class="logo" src="images/icon.png" width="112" height="112" alt="">
+<h1>How do you do?</h1>
+<p>A free mood tracker for iPhone and Apple Watch. Drag how you feel into the drop.</p>
+</div></header>
+<main>
+<section id="app">
+<h2>The app</h2>
+<p class="lead">Pick one mood or several, and their colours blend. Over time your days turn into a picture. The examples here use made-up data.</p>
+<div class="shots" tabindex="0" role="group" aria-label="Pictures of the app">
+<figure><img src="images/today.jpg" width="560" height="1217" alt="Eight moods around a drop that blends three colours"><figcaption>Your day</figcaption></figure>
+<figure><img src="images/year.jpg" width="560" height="1217" alt="A year of days as small coloured squares"><figcaption>Your year</figcaption></figure>
+<figure><img src="images/stats.jpg" width="560" height="1217" alt="A pie chart of moods with percentages"><figcaption>Your stats</figcaption></figure>
+<figure><img src="images/graph.jpg" width="560" height="1217" alt="A line graph of the average mood per week"><figcaption>Your ups and downs</figcaption></figure>
+<figure><img src="images/colours.jpg" width="560" height="1217" alt="Flowing bands of colour that fill the screen"><figcaption>Your colours</figcaption></figure>
+</div>
+</section>
+<section id="help">
+<h2>Help</h2>
+<div class="qa">
+<div><h3>How do I add a mood?</h3><p>Drag it into the drop in the centre. Add as many as you like, and their colours blend.</p></div>
+<div><h3>How do I take one out?</h3><p>Tap the empty dashed spot it left behind.</p></div>
+<div><h3>Can I fill in a day I missed?</h3><p>Yes. Use the left arrow on Today, or tap the day in the Year tab.</p></div>
+<div><h3>How are the percentages worked out?</h3><p>Every day counts the same. If you picked several moods, that day is split evenly between them.</p></div>
+<div><h3>When does the colour picture unlock?</h3><p>After you've logged 28 days.</p></div>
+<div><h3>How does the graph work?</h3><p>Open Stats and tap the line icon. Excited counts as 3, Happy 2, Relaxed 1, So-so 0, Exhausted -1, Anxious and Stressed -2, and Unhappy -3. The graph shows the average, and days you didn't log are left out.</p></div>
+<div><h3>How do I export to Excel?</h3><p>Open Stats and tap the share icon. Choose a day, month, year, range of dates or everything. You can also switch on a monthly reminder there.</p></div>
+<div><h3>How do I use it on Apple Watch?</h3><p>Turn the Digital Crown to a mood, then tap the drop to add it or take it out. The last seven days are shared with your iPhone.</p></div>
+<div><h3>How do I move to a new iPhone?</h3><p>Restore the new phone from a backup of the old one. No backup? On the old phone, export everything to Excel and keep the file somewhere safe. On the new one, open Stats, tap the share icon and choose Import from an Excel file.</p></div>
+</div>
+</section>
+<section id="privacy">
+<h2>Privacy policy</h2>
+<p class="lead">The app doesn't collect any personal data. How do you do? is made by Adithya Sarma. Last updated 27 December 2026.</p>
+<dl>
+<dt>What the app stores</dt><dd>Your moods, your notes and a few settings are saved on your iPhone. If you use the Apple Watch app, recent moods are also kept on your watch. They are not sent to me or to anyone else. The app has no account, no ads, no analytics and no tracking.</dd>
+<dt>Backups</dt><dd>If you back up your iPhone with iCloud or a computer, your moods and notes may be part of that backup. Apple's terms apply to iCloud backups.</dd>
+<dt>Exporting</dt><dd>When you export an Excel file, you choose where it goes. After that, the app or service you send it to is responsible for it.</dd>
+<dt>Deleting your data</dt><dd>You can remove a mood or a note at any time in the app. Deleting the app deletes everything it stored on your iPhone. Backups and files you exported are separate.</dd>
+<dt>Children</dt><dd>The app collects no data from anyone, including children.</dd>
+<dt>This website</dt><dd>This page sets no cookies and has no analytics. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> applies to that.</dd>
+<dt>Changes</dt><dd>If this policy changes, the new version will appear on this page with a new date.</dd>
+</dl>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p class="lead">Questions about the app or your privacy? Write to <a href="mailto:zaphod093@gmail.com">zaphod093@gmail.com</a>.</p>
+<p class="lead">How do you do? is for personal reflection. It isn't a medical app and doesn't give medical advice.</p>
+</section>
+</main>
+</body>
+</html>
