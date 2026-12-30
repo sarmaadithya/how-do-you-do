@@ -2,6 +2,8 @@
 
 A free, private mood tracker for iPhone and Apple Watch. Drag how you feel into the drop, mix as many moods as you like, and see your month and year in colour.
 
+**[Download it from the App Store](https://apps.apple.com/app/id6852686695)** (iOS 26 or later)
+
 No account, no ads, no tracking. Moods and notes stay on the device.
 
 - [Help and privacy policy](https://sarmaadithya.github.io/how-do-you-do/)
